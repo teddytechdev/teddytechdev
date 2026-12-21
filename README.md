@@ -1,36 +1,152 @@
-Hi 👋 My name is Kibet Wycliffe
-===============================
+<!--
+  TEDDYTECHDEV | GitHub Profile README
+  Premium Neon Blue Developer Edition
+--><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,50:0369a1,100:06b6d4&text=TEDDYTECHDEV&fontColor=ffffff&fontSize=55&fontAlignY=38&desc=Building%20The%20Future%20Of%20Technology&descAlignY=60&animation=fadeIn&fontColor=ffffff" width="100%"/><a href="https://github.com/Teddytechdev">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Kibet+Wycliffe;WhatsApp+Bot+Developer+%F0%9F%A4%96;Creator+of+TEDDY-XMD;Creator+of+TEDDY-XMD-ULTRA;Node.js+%7C+JavaScript+%7C+Automation;Welcome+to+my+Digital+World+%F0%9F%9A%80" alt="Typing SVG"/>
+</a><br/><a href="https://teddytech.store"><img src="https://img.shields.io/badge/WEBSITE-teddytech.store-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://github.com/Teddytechdev"><img src="https://img.shields.io/badge/GITHUB-Teddytechdev-181717?style=for-the-badge&logo=github"/></a>
+<a href="mailto:kibetwycliffe093@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0078D4?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-* 🌍  I'm based in Kenya
-* 🖥️  See my portfolio at [WEBSITE](http://developer.teddytech.store)
-* ✉️  You can contact me at [kibetwycliffe093@gmail.com](mailto:kibetwycliffe093@gmail.com)
-* 🚀  I'm currently working on [Teddy-x-pay](http://pay.teddytech.store)
-* 🧠  I'm currently learning Python, JavaScript, typescript
-* 👥  I'm looking to collaborate on Any project
+<img src="https://komarev.com/ghpvc/?username=Teddytechdev&style=for-the-badge&color=00D9FF&label=PROFILE+VISITORS"/></div>---
 
-<p align="left">
-<a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" alt="Dart" title="Dart" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.perl.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/perl-colored.svg" alt="Perl" title="Perl" width="36" height="36" /></a><a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" alt="Swift" title="Swift" width="36" height="36" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" alt="Go" title="Go" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" title="C#" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ruby-colored.svg" alt="Ruby" title="Ruby" width="36" height="36" /></a><a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kotlin-colored.svg" alt="Kotlin" title="Kotlin" width="36" height="36" /></a><a href="https://lua.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/lua-colored.svg" alt="Lua" title="Lua" width="36" height="36" /></a><a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rust-colored-dark.svg" alt="Rust" title="Rust" width="36" height="36" /></a><a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rlang-colored.svg" alt="rlang" title="rlang" width="36" height="36" /></a><a href="https://coffeescript.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/coffeescript-colored-dark.svg" alt="Coffeescript" title="Coffeescript" width="36" height="36" /></a><a href="https://spring.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/spring-boot-colored.svg" alt="Spring Boot" title="Spring Boot" width="36" height="36" /></a><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" alt="GNU Bash" title="GNU Bash" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.apple.com/xcode/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xcode-colored.svg" alt="XCode" title="XCode" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="Fast API" title="Fast API" width="36" height="36" /></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" title="Firebase" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored-dark.svg" alt="Photoshop" title="Photoshop" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored-dark.svg" alt="Illustrator" title="Illustrator" width="36" height="36" /></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored-dark.svg" alt="Premiere Pro" title="Premiere Pro" width="36" height="36" /></a><a href="https://filebase.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/filebase-colored.svg" alt="Filebase" title="Filebase" width="36" height="36" /></a><a href="https://polygon.technology/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/polygon-colored.svg" alt="Polygon" title="Polygon" width="36" height="36" /></a><a href="https://ethereum.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ethereum-colored.svg" alt="Ethereum" title="Ethereum" width="36" height="36" /></a><a href="https://www.argent.xyz/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/argent-colored.svg" alt="Argent" title="Argent" width="36" height="36" /></a><a href="https://web3js.readthedocs.io/en/v1.7.1/#" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/web3js-colored.svg" alt="Web3Js" title="Web3Js" width="36" height="36" /></a><a href="https://metamask.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/metamask-colored.svg" alt="MetaMask" title="MetaMask" width="36" height="36" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" /></a><a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" alt="Wordpress" title="Wordpress" width="36" height="36" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" alt="Ubuntu" title="Ubuntu" width="36" height="36" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored-dark.svg" alt="Django" title="Django" width="36" height="36" /></a><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" alt=".NET" title=".NET" width="36" height="36" /></a><a href="https://www.digitalocean.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/digitalocean-colored.svg" alt="Digital Ocean" title="Digital Ocean" width="36" height="36" /></a>
-</p>
 
-### Socials
+## 👨‍💻 About Me
 
-<p align="left"> <a href="https://www.github.com/Teddytechdev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.gitlab.com/teddytechdev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gitlab.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gitlab.svg" width="32" height="32" alt="GitLab" title="GitLab" /> </picture> </a> <a href="https://www.linkedin.com/in/teddytechdev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://www.youtube.com/@teddytechinc " target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" alt="YouTube" title="YouTube" /> </picture> </a> <a href="https://discord.com/users/Teddytech1" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" alt="Discord" title="Discord" /> </picture> </a> <a href="https://www.facebook.com/Kibet00" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" alt="Facebook" title="Facebook" /> </picture> </a></p>
-<a href="https://www.github.com/Teddytechdev" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/Teddytechdev?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-### Badges
+```javascript
+const Teddytechdev = {
+    name: "Kibet Wycliffe",
+    username: "Teddytechdev",
+    location: "Kenya 🇰🇪",
+    role: "WhatsApp Bot Developer & Software Engineer",
+    brand: "Teddytechdev",
 
-<b>My GitHub Stats</b>
+    projects: [
+        "TEDDY-XMD",
+        "TEDDY-XMD-ULTRA",
+        "Teddy-X-PAY"
+    ],
 
-<a href="http://www.github.com/Teddytechdev"><img src="https://github-readme-stats.vercel.app/api?username=Teddytechdev&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Teddytechdev's GitHub stats" /></a>
+    interests: [
+        "WhatsApp Bot Development 🤖",
+        "XMD Automation ⚡",
+        "Web Development 🌐",
+        "Backend Engineering 💻",
+        "Bot Hosting & Deployment 🚀"
+    ],
 
-<a href="http://www.github.com/Teddytechdev"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Teddytechdev&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+    currentlyLearning: [
+        "Python",
+        "JavaScript",
+        "TypeScript"
+    ],
 
-<a href="https://github.com/Teddytechdev" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Teddytechdev&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+    openToCollaboration: true
+};
 
-### Support Me
+console.log("Building the future of WhatsApp automation 🚀");
+```
+---
 
-<ul style="list-style-type: none; margin: 0;">
+🚀 My Projects
 
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/teddytechdev"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
+<div align="center"><a href="https://github.com/Teddytechdev">
+<img src="https://img.shields.io/badge/🤖_TEDDY--XMD-WhatsApp_Multi--Device_Bot-00D9FF?style=for-the-badge"/>
+</a><a href="https://github.com/Teddytechdev">
+<img src="https://img.shields.io/badge/⚡_TEDDY--XMD--ULTRA-Advanced_WhatsApp_Automation-0078D4?style=for-the-badge"/>
+</a><a href="https://pay.teddytech.store">
+<img src="https://img.shields.io/badge/💳_TEDDY--X--PAY-Payment_&_Merchant_Platform-2563EB?style=for-the-badge"/>
+</a><a href="https://teddytech.store">
+<img src="https://img.shields.io/badge/🌐_TEDDYTECH.STORE-Technology_&_Hosting-0891B2?style=for-the-badge"/>
+</a></div>🤖 WhatsApp Bot Development
 
-</ul>
+- WhatsApp Multi-Device bot systems
+- XMD bot development and customization
+- Pairing code and QR authentication
+- Bot plugins, commands, and automation
+- Backend APIs and deployment systems
+- WhatsApp bot hosting solutions
+
+---
+
+## 🌐 My Digital Presence
+
+```javascript
+const Teddytech = {
+    portfolio: "https://developer.teddytech.store",
+    website: "https://teddytech.store",
+    projects: {
+        "TEDDY-XMD": "WhatsApp Multi-Device Bot",
+        "TEDDY-XMD-ULTRA": "Advanced WhatsApp Automation",
+        "TEDDY-X-PAY": "Payment & Merchant Platform"
+    },
+    hosting: "https://host.teddytech.store",
+    contact: "kibetwycliffe093@gmail.com"
+};
+
+console.log("Explore my projects 🚀");
+```
+
+### 🚀 Explore My Projects
+
+- 🤖 [TEDDY-XMD](https://github.com/Teddytechdev)
+- ⚡ [TEDDY-XMD-ULTRA](https://github.com/Teddytechdev)
+- 💳 [TEDDY-X-PAY](https://pay.teddytech.store)
+- 🌐 [TEDDYTECH WEBSITE](https://teddytech.store)
+- 🖥️ [MY PORTFOLIO](https://developer.teddytech.store)
+- ☁️ [BOT HOSTING](https://host.teddytech.store)
+
+
+⚙️ Tech Stack
+
+<div align="center">Languages
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,php,java,cpp,c,go,ruby,rust,dart,swift,kotlin,lua,perl&theme=dark"/>Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite&theme=dark"/>Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,mongodb,mysql,postgres,supabase,firebase&theme=dark"/>Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,ubuntu,bash,docker,cloudflare,vercel&theme=dark"/>Creative & Web3
+
+<img src="https://skillicons.dev/icons?i=ps,ai,pr,wordpress,ethereum&theme=dark"/></div>---
+
+🌐 Connect With Me
+
+<div align="center"><a href="https://github.com/Teddytechdev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://gitlab.com/teddytechdev"><img src="https://img.shields.io/badge/GitLab-Connect-FC6D26?style=for-the-badge&logo=gitlab"/></a>
+<a href="https://www.linkedin.com/in/teddytechdev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="https://www.youtube.com/@teddytechinc"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube"/></a>
+<a href="https://discord.com/users/Teddytech1"><img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord"/></a>
+<a href="https://www.facebook.com/Kibet00"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook"/></a>
+
+</div>📧 Email: "kibetwycliffe093@gmail.com" (mailto:kibetwycliffe093@gmail.com)
+
+🌍 Portfolio: "developer.teddytech.store" (https://developer.teddytech.store)
+
+🌐 Website: "teddytech.store" (https://teddytech.store)
+
+💳 Project: "pay.teddytech.store" (https://pay.teddytech.store)
+
+---
+
+📊 GitHub Analytics
+
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Teddytechdev&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&icon_color=00D9FF" width="49%"/><img src="https://github-readme-streak-stats.herokuapp.com/?user=Teddytechdev&theme=tokyonight&hide_border=true&background=020617&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" width="49%"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Teddytechdev&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF" width="50%"/></div>---
+
+🏆 GitHub Trophies
+
+<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=Teddytechdev&theme=algolia&no-frame=true&no-bg=true&column=7"/></div>---
+
+💖 Support My Work
+
+If you love my projects and appreciate my development work, consider supporting me.
+
+<div align="center"><a href="https://www.buymeacoffee.com/teddytechdev">
+<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="180" alt="Buy Me a Coffee"/>
+</a></div>---
+
+<div align="center">🔥 TEDDYTECHDEV
+
+Innovating WhatsApp Automation. Building Powerful Bots. Creating the Future.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:020617,50:0369a1,100:06b6d4"/></div>
