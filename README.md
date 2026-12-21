@@ -110,23 +110,32 @@ console.log("Explore my projects 🚀");
 
 <img src="https://skillicons.dev/icons?i=ps,ai,pr,wordpress,ethereum&theme=dark"/></div>---
 
-🌐 Connect With Me
+## 🌐 Connect With Me
 
-<div align="center"><a href="https://github.com/Teddytechdev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/></a>
-<a href="https://gitlab.com/teddytechdev"><img src="https://img.shields.io/badge/GitLab-Connect-FC6D26?style=for-the-badge&logo=gitlab"/></a>
-<a href="https://www.linkedin.com/in/teddytechdev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-<a href="https://www.youtube.com/@teddytechinc"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube"/></a>
-<a href="https://discord.com/users/Teddytech1"><img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord"/></a>
-<a href="https://www.facebook.com/Kibet00"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook"/></a>
+<p align="center">
+  <a href="https://developer.teddytech.store">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C7FF?style=for-the-badge&logo= firefox&logoColor=white" />
+  </a>
+  <a href="https://teddytech.store">
+    <img src="https://img.shields.io/badge/Website-Teddytech-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="mailto:kibetwycliffe093@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/teddytechdev">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.youtube.com/@teddytechinc">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://discord.com">
+    <img src="https://img.shields.io/badge/Discord-Join%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+</p>
 
-</div>📧 Email: "kibetwycliffe093@gmail.com" (mailto:kibetwycliffe093@gmail.com)
-
-🌍 Portfolio: "developer.teddytech.store" (https://developer.teddytech.store)
-
-🌐 Website: "teddytech.store" (https://teddytech.store)
-
-💳 Project: "pay.teddytech.store" (https://pay.teddytech.store)
-
+<p align="center">
+  💬 Open to collaborations, exciting projects, and developer connections!
+</p>
 ---
 
 📊 GitHub Analytics
